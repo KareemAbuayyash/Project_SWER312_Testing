@@ -1,0 +1,422 @@
+# Created at 2025-11-16T14:34:24.371
+TestSet has not finished before stream error has appeared >> initializing exit by non-null configuration: DEFAULT
+java.io.EOFException
+	at java.base/java.io.DataInputStream.readFully(DataInputStream.java:215)
+	at java.base/java.io.DataInputStream.readInt(DataInputStream.java:390)
+	at org.apache.maven.surefire.booter.MasterProcessCommand.decode(MasterProcessCommand.java:115)
+	at org.apache.maven.surefire.booter.CommandReader$CommandRunnable.run(CommandReader.java:391)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+
+
+# Created at 2025-11-16T14:34:25.192
+Unexpected IOException with stream:   [32mWhen [0m[32mI enter username [0m[32m[1m"Sarah"[0m[32m and password [0m[32m[1m"123456"[0m [90m# com.example.steps.LoginSteps.i_enter_username_and_password(java.lang.String,java.lang.String)[0m
+
+
+# Created at 2025-11-16T14:34:25.193
+Unexpected IOException with stream:   [32mAnd [0m[32mI click the login button[0m                        [90m# com.example.steps.LoginSteps.i_click_the_login_button()[0m
+
+
+# Created at 2025-11-16T14:34:25.218
+Unexpected IOException with stream:   [32mThen [0m[32mI should see the [0m[32m[1m"Student"[0m[32m title[0m               [90m# com.example.steps.LoginSteps.i_should_see_the_title(java.lang.String)[0m
+
+
+# Created at 2025-11-16T14:34:25.349
+Unexpected IOException: 6,1,Login Functionality,Student login successfully(Login Functionality),null,null,null
+
+
+# Created at 2025-11-16T14:34:25.349
+Unexpected IOException: 5,1,Login Functionality,Student views profile settings(Login Functionality),null,null,null
+
+
+# Created at 2025-11-16T14:34:25.353
+Unexpected IOException with stream: 
+Scenario: Student views profile settings                                    [90m# src/test/resources/features/login.feature:24[0m
+
+
+# Created at 2025-11-16T14:34:25.507
+Unexpected IOException with stream: Nov 16, 2025 2:34:25 PM org.openqa.selenium.manager.SeleniumManager lambda$runCommand$1
+INFO: Driver path: C:\Users\Kareemp4p4\.cache\selenium\chromedriver\win64\142.0.7444.162\chromedriver.exe
+
+
+# Created at 2025-11-16T14:34:25.508
+Unexpected IOException with stream: Nov 16, 2025 2:34:25 PM org.openqa.selenium.manager.SeleniumManager lambda$runCommand$1
+INFO: Browser path: C:\Program Files\Google\Chrome\Application\chrome.exe
+
+
+# Created at 2025-11-16T14:34:26.106
+Unexpected IOException with stream: Nov 16, 2025 2:34:26 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 142
+
+
+# Created at 2025-11-16T14:34:26.107
+Unexpected IOException with stream: Nov 16, 2025 2:34:26 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 142.0.7444.135. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.12.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+
+
+# Created at 2025-11-16T14:34:27.664
+Unexpected IOException with stream:   [32mGiven [0m[32mI am on the login page[0m                                              [90m# com.example.steps.LoginSteps.i_am_on_the_login_page()[0m
+
+
+# Created at 2025-11-16T14:34:31.000
+Unexpected IOException with stream:   [32mWhen [0m[32mI enter username [0m[32m[1m"Sarah"[0m[32m and password [0m[32m[1m"123456"[0m                       [90m# com.example.steps.LoginSteps.i_enter_username_and_password(java.lang.String,java.lang.String)[0m
+
+
+# Created at 2025-11-16T14:34:31.001
+Unexpected IOException with stream:   [32mAnd [0m[32mI click the login button[0m                                              [90m# com.example.steps.LoginSteps.i_click_the_login_button()[0m
+
+
+# Created at 2025-11-16T14:34:33.011
+Unexpected IOException with stream:   [31mWhen [0m[31mI click the profile menu[0m                                             [90m# com.example.steps.LoginSteps.i_click_the_profile_menu()[0m
+
+
+# Created at 2025-11-16T14:34:33.012
+Unexpected IOException with stream:       [31morg.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=142.0.7444.135)
+Build info: version: '4.12.0', revision: '249f2a7d1b*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b676032a9661a4bc5c07f3d646c39abd, findElement {using=xpath, value=//*[@id="root"]/div/div/header/div[2]/button[3]/span}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.135, chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c..., userDataDir: C:\Users\KAREEM~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50740}, goog:processID: 40376, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50740/devtoo..., se:cdpVersion: 142.0.7444.135, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b676032a9661a4bc5c07f3d646c39abd
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:171)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:359)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:353)
+	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:194)
+	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:190)
+	at org.openqa.selenium.support.ui.ExpectedConditions$22.apply(ExpectedConditions.java:627)
+	at org.openqa.selenium.support.ui.ExpectedConditions$22.apply(ExpectedConditions.java:624)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:205)
+	at com.example.Pages.BasePage.click(BasePage.java:43)
+	at com.example.Pages.StudentCoursePage.clickProfileMenu(StudentCoursePage.java:67)
+	at com.example.steps.LoginSteps.i_click_the_profile_menu(LoginSteps.java:74)
+	at ✽.I click the profile menu(file:///C:/Users/Kareemp4p4/Downloads/New%20folder%20(6)/demo/src/test/resources/features/login.feature:28)
+[0m
+
+
+# Created at 2025-11-16T14:34:33.017
+Unexpected IOException with stream:   [36mAnd [0m[36mI click settings[0m                                                      [90m# com.example.steps.LoginSteps.i_click_settings()[0m
+
+
+# Created at 2025-11-16T14:34:33.018
+Unexpected IOException with stream:   [36mThen [0m[36mI should see the profile settings page with title [0m[36m[1m"Profile Settings"[0m [90m# com.example.steps.LoginSteps.i_should_see_the_profile_settings_page_with_title(java.lang.String)[0m
+
+
+# Created at 2025-11-16T14:34:33.085
+Unexpected IOException: 7,1,Login Functionality,Student views profile settings(Login Functionality),null,invalid session id: session deleted as the browser has closed the connection\000Afrom disconnected: not connected to DevTools\000A  (Session info: chrome=142.0.7444.135)\000ABuild info: version: '4.12.0'\002C revision: '249f2a7d1b*'\000ASystem info: os.name: 'Windows 11'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '24.0.2'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACommand: [b676032a9661a4bc5c07f3d646c39abd\002C findElement {using=xpath\002C value=//*[@id="root"]/div/div/header/div[2]/button[3]/span}]\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 142.0.7444.135\002C chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c...\002C userDataDir: C:\005CUsers\005CKAREEM~1\005CAppData\005CL...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:50740}\002C goog:processID: 40376\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:50740/devtoo...\002C se:cdpVersion: 142.0.7444.135\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: b676032a9661a4bc5c07f3d646c39abd,null,invalid session id: session deleted as the browser has closed the connection\000Afrom disconnected: not connected to DevTools\000A  (Session info: chrome=142.0.7444.135)\000ABuild info: version: '4.12.0'\002C revision: '249f2a7d1b*'\000ASystem info: os.name: 'Windows 11'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '24.0.2'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACommand: [b676032a9661a4bc5c07f3d646c39abd\002C findElement {using=xpath\002C value=//*[@id="root"]/div/div/header/div[2]/button[3]/span}]\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 142.0.7444.135\002C chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c...\002C userDataDir: C:\005CUsers\005CKAREEM~1\005CAppData\005CL...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:50740}\002C goog:processID: 40376\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:50740/devtoo...\002C se:cdpVersion: 142.0.7444.135\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: b676032a9661a4bc5c07f3d646c39abd,invalid session id: session deleted as the browser has closed the connection\000Afrom disconnected: not connected to DevTools\000A  (Session info: chrome=142.0.7444.135)\000ABuild info: version: '4.12.0'\002C revision: '249f2a7d1b*'\000ASystem info: os.name: 'Windows 11'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '24.0.2'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACommand: [b676032a9661a4bc5c07f3d646c39abd\002C findElement {using=xpath\002C value=//*[@id="root"]/div/div/header/div[2]/button[3]/span}]\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 142.0.7444.135\002C chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c...\002C userDataDir: C:\005CUsers\005CKAREEM~1\005CAppData\005CL...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:50740}\002C goog:processID: 40376\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:50740/devtoo...\002C se:cdpVersion: 142.0.7444.135\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: b676032a9661a4bc5c07f3d646c39abd,org.openqa.selenium.NoSuchSessionException: \000Ainvalid session id: session deleted as the browser has closed the connection\000Afrom disconnected: not connected to DevTools\000A  (Session info: chrome=142.0.7444.135)\000ABuild info: version: '4.12.0'\002C revision: '249f2a7d1b*'\000ASystem info: os.name: 'Windows 11'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '24.0.2'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACommand: [b676032a9661a4bc5c07f3d646c39abd\002C findElement {using=xpath\002C value=//*[@id="root"]/div/div/header/div[2]/button[3]/span}]\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 142.0.7444.135\002C chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c...\002C userDataDir: C:\005CUsers\005CKAREEM~1\005CAppData\005CL...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:50740}\002C goog:processID: 40376\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:50740/devtoo...\002C se:cdpVersion: 142.0.7444.135\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: b676032a9661a4bc5c07f3d646c39abd\000A
+
+
+# Created at 2025-11-16T14:34:33.086
+Unexpected IOException: 5,1,Quiz Management,Instructor creates a new quiz(Quiz Management),null,null,null
+
+
+# Created at 2025-11-16T14:34:33.092
+Unexpected IOException with stream: 
+Scenario: Instructor creates a new quiz                                    [90m# src/test/resources/features/quizzes.feature:6[0m
+
+
+# Created at 2025-11-16T14:34:33.246
+Unexpected IOException with stream: Nov 16, 2025 2:34:33 PM org.openqa.selenium.manager.SeleniumManager lambda$runCommand$1
+INFO: Driver path: C:\Users\Kareemp4p4\.cache\selenium\chromedriver\win64\142.0.7444.162\chromedriver.exe
+
+
+# Created at 2025-11-16T14:34:33.247
+Unexpected IOException with stream: Nov 16, 2025 2:34:33 PM org.openqa.selenium.manager.SeleniumManager lambda$runCommand$1
+INFO: Browser path: C:\Program Files\Google\Chrome\Application\chrome.exe
+
+
+# Created at 2025-11-16T14:34:33.843
+Unexpected IOException with stream: Nov 16, 2025 2:34:33 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 142
+
+
+# Created at 2025-11-16T14:34:33.844
+Unexpected IOException with stream: Nov 16, 2025 2:34:33 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 142.0.7444.135. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.12.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+
+
+# Created at 2025-11-16T14:34:36.008
+Unexpected IOException with stream:   [31mGiven [0m[31mI am logged in as instructor[0m                                       [90m# com.example.steps.LoginSteps.i_am_logged_in_as_instructor()[0m
+      [31morg.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=142.0.7444.135)
+Build info: version: '4.12.0', revision: '249f2a7d1b*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [69440502e64546e6f779305ebd8fbaf3, findElement {using=name, value=password}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.135, chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c..., userDataDir: C:\Users\KAREEM~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64837}, goog:processID: 36844, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64837/devtoo..., se:cdpVersion: 142.0.7444.135, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 69440502e64546e6f779305ebd8fbaf3
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:171)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:359)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:353)
+	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:194)
+	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:190)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:205)
+	at com.example.Pages.BasePage.waitVisible(BasePage.java:19)
+	at com.example.Pages.BasePage.type(BasePage.java:37)
+	at com.example.Pages.LoginPage.loginValid(LoginPage.java:33)
+	at com.example.steps.LoginSteps.i_am_logged_in_as_instructor(LoginSteps.java:57)
+	at ✽.I am logged in as instructor(file:///C:/Users/Kareemp4p4/Downloads/New%20folder%20(6)/demo/src/test/resources/features/quizzes.feature:7)
+[0m
+
+
+# Created at 2025-11-16T14:34:36.010
+Unexpected IOException with stream:   [36mWhen [0m[36mI navigate to the quizzes page[0m                                      [90m# com.example.steps.QuizzesSteps.i_navigate_to_the_quizzes_page()[0m
+
+
+# Created at 2025-11-16T14:34:36.011
+Unexpected IOException with stream:   [36mThen [0m[36mI should see the [0m[36m[1m"Quizzes"[0m[36m page title[0m                               [90m# com.example.steps.QuizzesSteps.i_should_see_the_page_title(java.lang.String)[0m
+
+
+# Created at 2025-11-16T14:34:36.011
+Unexpected IOException with stream:   [36mWhen [0m[36mI create a quiz for [0m[36m[1m"Beginner French"[0m[36m course[0m                        [90m# com.example.steps.QuizzesSteps.i_create_a_quiz_for_course(java.lang.String)[0m
+
+
+# Created at 2025-11-16T14:34:36.012
+Unexpected IOException with stream:   [36mAnd [0m[36mI set quiz title to [0m[36m[1m"Midterm Review"[0m                                 [90m# com.example.steps.QuizzesSteps.i_set_quiz_title_to(java.lang.String)[0m
+
+
+# Created at 2025-11-16T14:34:36.015
+Unexpected IOException with stream:   [36mAnd [0m[36mI set questions per page to [0m[36m[1m"2"[0m                                      [90m# com.example.steps.QuizzesSteps.i_set_questions_per_page_to(java.lang.String)[0m
+
+
+# Created at 2025-11-16T14:34:36.015
+Unexpected IOException with stream:   [36mAnd [0m[36mI add a question [0m[36m[1m"2+2 ="[0m[36m with options [0m[36m[1m"3,4,5"[0m[36m and correct answer [0m[36m[1m"4"[0m [90m# com.example.steps.QuizzesSteps.i_add_a_question_with_options_and_correct_answer(java.lang.String,java.lang.String,java.lang.String)[0m
+
+
+# Created at 2025-11-16T14:34:36.016
+Unexpected IOException with stream:   [36mThen [0m[36mthe quiz should be created successfully[0m                             [90m# com.example.steps.QuizzesSteps.the_quiz_should_be_created_successfully()[0m
+
+
+# Created at 2025-11-16T14:34:36.097
+Unexpected IOException: 7,1,Quiz Management,Instructor creates a new quiz(Quiz Management),null,invalid session id: session deleted as the browser has closed the connection\000Afrom disconnected: not connected to DevTools\000A  (Session info: chrome=142.0.7444.135)\000ABuild info: version: '4.12.0'\002C revision: '249f2a7d1b*'\000ASystem info: os.name: 'Windows 11'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '24.0.2'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACommand: [69440502e64546e6f779305ebd8fbaf3\002C findElement {using=name\002C value=password}]\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 142.0.7444.135\002C chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c...\002C userDataDir: C:\005CUsers\005CKAREEM~1\005CAppData\005CL...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:64837}\002C goog:processID: 36844\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:64837/devtoo...\002C se:cdpVersion: 142.0.7444.135\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: 69440502e64546e6f779305ebd8fbaf3,null,invalid session id: session deleted as the browser has closed the connection\000Afrom disconnected: not connected to DevTools\000A  (Session info: chrome=142.0.7444.135)\000ABuild info: version: '4.12.0'\002C revision: '249f2a7d1b*'\000ASystem info: os.name: 'Windows 11'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '24.0.2'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACommand: [69440502e64546e6f779305ebd8fbaf3\002C findElement {using=name\002C value=password}]\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 142.0.7444.135\002C chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c...\002C userDataDir: C:\005CUsers\005CKAREEM~1\005CAppData\005CL...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:64837}\002C goog:processID: 36844\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:64837/devtoo...\002C se:cdpVersion: 142.0.7444.135\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: 69440502e64546e6f779305ebd8fbaf3,invalid session id: session deleted as the browser has closed the connection\000Afrom disconnected: not connected to DevTools\000A  (Session info: chrome=142.0.7444.135)\000ABuild info: version: '4.12.0'\002C revision: '249f2a7d1b*'\000ASystem info: os.name: 'Windows 11'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '24.0.2'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACommand: [69440502e64546e6f779305ebd8fbaf3\002C findElement {using=name\002C value=password}]\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 142.0.7444.135\002C chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c...\002C userDataDir: C:\005CUsers\005CKAREEM~1\005CAppData\005CL...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:64837}\002C goog:processID: 36844\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:64837/devtoo...\002C se:cdpVersion: 142.0.7444.135\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: 69440502e64546e6f779305ebd8fbaf3,org.openqa.selenium.NoSuchSessionException: \000Ainvalid session id: session deleted as the browser has closed the connection\000Afrom disconnected: not connected to DevTools\000A  (Session info: chrome=142.0.7444.135)\000ABuild info: version: '4.12.0'\002C revision: '249f2a7d1b*'\000ASystem info: os.name: 'Windows 11'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '24.0.2'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACommand: [69440502e64546e6f779305ebd8fbaf3\002C findElement {using=name\002C value=password}]\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 142.0.7444.135\002C chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c...\002C userDataDir: C:\005CUsers\005CKAREEM~1\005CAppData\005CL...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:64837}\002C goog:processID: 36844\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:64837/devtoo...\002C se:cdpVersion: 142.0.7444.135\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: 69440502e64546e6f779305ebd8fbaf3\000A
+
+
+# Created at 2025-11-16T14:34:36.098
+Unexpected IOException: 5,1,Quiz Management,Instructor checks quiz submissions(Quiz Management),null,null,null
+
+
+# Created at 2025-11-16T14:34:36.101
+Unexpected IOException with stream: 
+Scenario: Instructor checks quiz submissions                [90m# src/test/resources/features/quizzes.feature:16[0m
+
+
+# Created at 2025-11-16T14:34:36.257
+Unexpected IOException with stream: Nov 16, 2025 2:34:36 PM org.openqa.selenium.manager.SeleniumManager lambda$runCommand$1
+INFO: Driver path: C:\Users\Kareemp4p4\.cache\selenium\chromedriver\win64\142.0.7444.162\chromedriver.exe
+
+
+# Created at 2025-11-16T14:34:36.258
+Unexpected IOException with stream: Nov 16, 2025 2:34:36 PM org.openqa.selenium.manager.SeleniumManager lambda$runCommand$1
+INFO: Browser path: C:\Program Files\Google\Chrome\Application\chrome.exe
+
+
+# Created at 2025-11-16T14:34:36.852
+Unexpected IOException with stream: Nov 16, 2025 2:34:36 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 142
+
+
+# Created at 2025-11-16T14:34:36.852
+Unexpected IOException with stream: Nov 16, 2025 2:34:36 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 142.0.7444.135. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.12.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+
+
+# Created at 2025-11-16T14:34:39.624
+Unexpected IOException with stream:   [31mGiven [0m[31mI am logged in as instructor[0m                        [90m# com.example.steps.LoginSteps.i_am_logged_in_as_instructor()[0m
+      [31morg.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=142.0.7444.135)
+Build info: version: '4.12.0', revision: '249f2a7d1b*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0b34d1a592fe228eb972dd278ca67522, findElement {using=xpath, value=//button[@type='submit' and normalize-space() = 'Sign in']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.135, chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c..., userDataDir: C:\Users\KAREEM~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53834}, goog:processID: 18300, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53834/devtoo..., se:cdpVersion: 142.0.7444.135, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0b34d1a592fe228eb972dd278ca67522
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:171)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:359)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:353)
+	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:194)
+	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:190)
+	at org.openqa.selenium.support.ui.ExpectedConditions$22.apply(ExpectedConditions.java:627)
+	at org.openqa.selenium.support.ui.ExpectedConditions$22.apply(ExpectedConditions.java:624)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:205)
+	at com.example.Pages.BasePage.click(BasePage.java:43)
+	at com.example.Pages.LoginPage.loginValid(LoginPage.java:39)
+	at com.example.steps.LoginSteps.i_am_logged_in_as_instructor(LoginSteps.java:57)
+	at ✽.I am logged in as instructor(file:///C:/Users/Kareemp4p4/Downloads/New%20folder%20(6)/demo/src/test/resources/features/quizzes.feature:17)
+[0m
+
+
+# Created at 2025-11-16T14:34:39.625
+Unexpected IOException with stream:   [36mWhen [0m[36mI navigate to quiz submissions page[0m                  [90m# com.example.steps.QuizzesSteps.i_navigate_to_quiz_submissions_page()[0m
+
+
+# Created at 2025-11-16T14:34:39.626
+Unexpected IOException with stream:   [36mAnd [0m[36mI select course [0m[36m[1m"Beginner French"[0m[36m for submissions[0m     [90m# com.example.steps.QuizzesSteps.i_select_course_for_submissions(java.lang.String)[0m
+
+
+# Created at 2025-11-16T14:34:39.626
+Unexpected IOException with stream:   [36mAnd [0m[36mI select quiz [0m[36m[1m"QUIZ 1"[0m[36m for submissions[0m                [90m# com.example.steps.QuizzesSteps.i_select_quiz_for_submissions(java.lang.String)[0m
+
+
+# Created at 2025-11-16T14:34:39.627
+Unexpected IOException with stream:   [36mThen [0m[36mI should see student [0m[36m[1m"Sarah"[0m[36m in the submissions list[0m [90m# com.example.steps.QuizzesSteps.i_should_see_student_in_the_submissions_list(java.lang.String)[0m
+
+
+# Created at 2025-11-16T14:34:39.627
+Unexpected IOException with stream:   [36mWhen [0m[36mI click view answer for the submission[0m               [90m# com.example.steps.QuizzesSteps.i_click_view_answer_for_the_submission()[0m
+
+
+# Created at 2025-11-16T14:34:39.627
+Unexpected IOException with stream:   [36mThen [0m[36mI should see the student's quiz answers[0m              [90m# com.example.steps.QuizzesSteps.i_should_see_the_students_quiz_answers()[0m
+
+
+# Created at 2025-11-16T14:34:39.680
+Unexpected IOException: 7,1,Quiz Management,Instructor checks quiz submissions(Quiz Management),null,invalid session id: session deleted as the browser has closed the connection\000Afrom disconnected: not connected to DevTools\000A  (Session info: chrome=142.0.7444.135)\000ABuild info: version: '4.12.0'\002C revision: '249f2a7d1b*'\000ASystem info: os.name: 'Windows 11'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '24.0.2'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACommand: [0b34d1a592fe228eb972dd278ca67522\002C findElement {using=xpath\002C value=//button[@type='submit' and normalize-space() = 'Sign in']}]\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 142.0.7444.135\002C chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c...\002C userDataDir: C:\005CUsers\005CKAREEM~1\005CAppData\005CL...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:53834}\002C goog:processID: 18300\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:53834/devtoo...\002C se:cdpVersion: 142.0.7444.135\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: 0b34d1a592fe228eb972dd278ca67522,null,invalid session id: session deleted as the browser has closed the connection\000Afrom disconnected: not connected to DevTools\000A  (Session info: chrome=142.0.7444.135)\000ABuild info: version: '4.12.0'\002C revision: '249f2a7d1b*'\000ASystem info: os.name: 'Windows 11'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '24.0.2'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACommand: [0b34d1a592fe228eb972dd278ca67522\002C findElement {using=xpath\002C value=//button[@type='submit' and normalize-space() = 'Sign in']}]\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 142.0.7444.135\002C chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c...\002C userDataDir: C:\005CUsers\005CKAREEM~1\005CAppData\005CL...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:53834}\002C goog:processID: 18300\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:53834/devtoo...\002C se:cdpVersion: 142.0.7444.135\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: 0b34d1a592fe228eb972dd278ca67522,invalid session id: session deleted as the browser has closed the connection\000Afrom disconnected: not connected to DevTools\000A  (Session info: chrome=142.0.7444.135)\000ABuild info: version: '4.12.0'\002C revision: '249f2a7d1b*'\000ASystem info: os.name: 'Windows 11'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '24.0.2'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACommand: [0b34d1a592fe228eb972dd278ca67522\002C findElement {using=xpath\002C value=//button[@type='submit' and normalize-space() = 'Sign in']}]\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 142.0.7444.135\002C chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c...\002C userDataDir: C:\005CUsers\005CKAREEM~1\005CAppData\005CL...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:53834}\002C goog:processID: 18300\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:53834/devtoo...\002C se:cdpVersion: 142.0.7444.135\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: 0b34d1a592fe228eb972dd278ca67522,org.openqa.selenium.NoSuchSessionException: \000Ainvalid session id: session deleted as the browser has closed the connection\000Afrom disconnected: not connected to DevTools\000A  (Session info: chrome=142.0.7444.135)\000ABuild info: version: '4.12.0'\002C revision: '249f2a7d1b*'\000ASystem info: os.name: 'Windows 11'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '24.0.2'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACommand: [0b34d1a592fe228eb972dd278ca67522\002C findElement {using=xpath\002C value=//button[@type='submit' and normalize-space() = 'Sign in']}]\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 142.0.7444.135\002C chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c...\002C userDataDir: C:\005CUsers\005CKAREEM~1\005CAppData\005CL...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:53834}\002C goog:processID: 18300\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:53834/devtoo...\002C se:cdpVersion: 142.0.7444.135\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: 0b34d1a592fe228eb972dd278ca67522\000A
+
+
+# Created at 2025-11-16T14:34:39.681
+Unexpected IOException: 5,1,User Management,Admin manages users(User Management),null,null,null
+
+
+# Created at 2025-11-16T14:34:39.684
+Unexpected IOException with stream: 
+Scenario: Admin manages users                                                                                             [90m# src/test/resources/features/users.feature:6[0m
+
+
+# Created at 2025-11-16T14:34:39.843
+Unexpected IOException with stream: Nov 16, 2025 2:34:39 PM org.openqa.selenium.manager.SeleniumManager lambda$runCommand$1
+INFO: Driver path: C:\Users\Kareemp4p4\.cache\selenium\chromedriver\win64\142.0.7444.162\chromedriver.exe
+
+
+# Created at 2025-11-16T14:34:39.844
+Unexpected IOException with stream: Nov 16, 2025 2:34:39 PM org.openqa.selenium.manager.SeleniumManager lambda$runCommand$1
+INFO: Browser path: C:\Program Files\Google\Chrome\Application\chrome.exe
+
+
+# Created at 2025-11-16T14:34:40.460
+Unexpected IOException with stream: Nov 16, 2025 2:34:40 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 142
+
+
+# Created at 2025-11-16T14:34:40.460
+Unexpected IOException with stream: Nov 16, 2025 2:34:40 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 142.0.7444.135. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.12.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+
+
+# Created at 2025-11-16T14:34:42.090
+Unexpected IOException with stream:   [31mGiven [0m[31mI am logged in as admin[0m                                                                                           [90m# com.example.steps.LoginSteps.i_am_logged_in_as_admin()[0m
+      [31morg.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=142.0.7444.135)
+Build info: version: '4.12.0', revision: '249f2a7d1b*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [8efd9e743baf51df2ba6be519b3c835d, findElement {using=name, value=username}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.135, chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c..., userDataDir: C:\Users\KAREEM~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63092}, goog:processID: 11736, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63092/devtoo..., se:cdpVersion: 142.0.7444.135, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8efd9e743baf51df2ba6be519b3c835d
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:171)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:66)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:359)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:353)
+	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:194)
+	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:190)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:205)
+	at com.example.Pages.BasePage.waitVisible(BasePage.java:19)
+	at com.example.Pages.BasePage.type(BasePage.java:37)
+	at com.example.Pages.LoginPage.loginValid(LoginPage.java:27)
+	at com.example.steps.LoginSteps.i_am_logged_in_as_admin(LoginSteps.java:51)
+	at ✽.I am logged in as admin(file:///C:/Users/Kareemp4p4/Downloads/New%20folder%20(6)/demo/src/test/resources/features/users.feature:7)
+[0m
+
+
+# Created at 2025-11-16T14:34:42.091
+Unexpected IOException with stream:   [36mWhen [0m[36mI navigate to the users page[0m                                                                                       [90m# com.example.steps.UsersSteps.i_navigate_to_the_users_page()[0m
+
+
+# Created at 2025-11-16T14:34:42.091
+Unexpected IOException with stream:   [36mThen [0m[36mI should see the users management interface[0m                                                                        [90m# com.example.steps.UsersSteps.i_should_see_the_users_management_interface()[0m
+
+
+# Created at 2025-11-16T14:34:42.092
+Unexpected IOException with stream:   [36mWhen [0m[36mI delete user [0m[36m[1m"kareem"[0m[36m if exists[0m                                                                                   [90m# com.example.steps.UsersSteps.i_delete_user_if_exists(java.lang.String)[0m
+
+
+# Created at 2025-11-16T14:34:42.092
+Unexpected IOException with stream:   [36mWhen [0m[36mI add a new user with username [0m[36m[1m"kareem"[0m[36m email [0m[36m[1m"kareem@gmail.com"[0m[36m name [0m[36m[1m"Kareem"[0m[36m password [0m[36m[1m"123456"[0m[36m role [0m[36m[1m"INSTRUCTOR"[0m [90m# com.example.steps.UsersSteps.i_add_a_new_user(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[0m
+
+
+# Created at 2025-11-16T14:34:42.093
+Unexpected IOException with stream:   [36mThen [0m[36mthe user [0m[36m[1m"kareem"[0m[36m should appear in the users list[0m                                                                  [90m# com.example.steps.UsersSteps.the_user_should_appear_in_the_users_list(java.lang.String)[0m
+
+
+# Created at 2025-11-16T14:34:42.145
+Unexpected IOException: 7,1,User Management,Admin manages users(User Management),null,invalid session id: session deleted as the browser has closed the connection\000Afrom disconnected: not connected to DevTools\000A  (Session info: chrome=142.0.7444.135)\000ABuild info: version: '4.12.0'\002C revision: '249f2a7d1b*'\000ASystem info: os.name: 'Windows 11'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '24.0.2'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACommand: [8efd9e743baf51df2ba6be519b3c835d\002C findElement {using=name\002C value=username}]\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 142.0.7444.135\002C chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c...\002C userDataDir: C:\005CUsers\005CKAREEM~1\005CAppData\005CL...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:63092}\002C goog:processID: 11736\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:63092/devtoo...\002C se:cdpVersion: 142.0.7444.135\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: 8efd9e743baf51df2ba6be519b3c835d,null,invalid session id: session deleted as the browser has closed the connection\000Afrom disconnected: not connected to DevTools\000A  (Session info: chrome=142.0.7444.135)\000ABuild info: version: '4.12.0'\002C revision: '249f2a7d1b*'\000ASystem info: os.name: 'Windows 11'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '24.0.2'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACommand: [8efd9e743baf51df2ba6be519b3c835d\002C findElement {using=name\002C value=username}]\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 142.0.7444.135\002C chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c...\002C userDataDir: C:\005CUsers\005CKAREEM~1\005CAppData\005CL...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:63092}\002C goog:processID: 11736\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:63092/devtoo...\002C se:cdpVersion: 142.0.7444.135\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: 8efd9e743baf51df2ba6be519b3c835d,invalid session id: session deleted as the browser has closed the connection\000Afrom disconnected: not connected to DevTools\000A  (Session info: chrome=142.0.7444.135)\000ABuild info: version: '4.12.0'\002C revision: '249f2a7d1b*'\000ASystem info: os.name: 'Windows 11'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '24.0.2'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACommand: [8efd9e743baf51df2ba6be519b3c835d\002C findElement {using=name\002C value=username}]\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 142.0.7444.135\002C chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c...\002C userDataDir: C:\005CUsers\005CKAREEM~1\005CAppData\005CL...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:63092}\002C goog:processID: 11736\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:63092/devtoo...\002C se:cdpVersion: 142.0.7444.135\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: 8efd9e743baf51df2ba6be519b3c835d,org.openqa.selenium.NoSuchSessionException: \000Ainvalid session id: session deleted as the browser has closed the connection\000Afrom disconnected: not connected to DevTools\000A  (Session info: chrome=142.0.7444.135)\000ABuild info: version: '4.12.0'\002C revision: '249f2a7d1b*'\000ASystem info: os.name: 'Windows 11'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '24.0.2'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACommand: [8efd9e743baf51df2ba6be519b3c835d\002C findElement {using=name\002C value=username}]\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 142.0.7444.135\002C chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c...\002C userDataDir: C:\005CUsers\005CKAREEM~1\005CAppData\005CL...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:63092}\002C goog:processID: 11736\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:63092/devtoo...\002C se:cdpVersion: 142.0.7444.135\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: 8efd9e743baf51df2ba6be519b3c835d\000A
+
+
+# Created at 2025-11-16T14:34:42.169
+Unexpected IOException with stream: [32m[1m┌───────────────────────────────────────────────────────────────────────────────────┐[0m
+[32m[1m│[0m Share your Cucumber Report with your team at [36m[1m[4mhttps://reports.cucumber.io[0m          [32m[1m│[0m
+[32m[1m│[0m Activate publishing with one of the following:                                    [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.enabled[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m Environment variable:                            [36mCUCUMBER_PUBLISH_ENABLED[0m=[36mtrue[0m    [32m[1m│[0m
+[32m[1m│[0m JUnit:                                           [36m@CucumberOptions[0m(publish = [36mtrue[0m) [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m More information at [36mhttps://cucumber.io/docs/cucumber/environment-variables/[0m      [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m Disable this message with one of the following:                                   [32m[1m│[0m
+[32m[1m│[0m                                                                                   [32m[1m│[0m
+[32m[1m│[0m src/test/resources/cucumber.properties:          [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m│[0m src/test/resources/junit-platform.properties:    [36mcucumber.publish.quiet[0m=[36mtrue[0m      [32m[1m│[0m
+[32m[1m└───────────────────────────────────────────────────────────────────────────────────┘[0m
+
+
+# Created at 2025-11-16T14:34:42.169
+Unexpected IOException: 2,1,User Management,User Management,null,null,null
+
+
